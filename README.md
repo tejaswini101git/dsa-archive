@@ -111,6 +111,7 @@ Every solution aims to document:
 | [0350-intersection-of-two-arrays-ii](https://github.com/tejaswini101git/dsa-archive/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0392-is-subsequence](https://github.com/tejaswini101git/dsa-archive/tree/main/0392-is-subsequence/) | Easy |
 | [0881-boats-to-save-people](https://github.com/tejaswini101git/dsa-archive/tree/main/0881-boats-to-save-people/) | Medium |
+| [0925-long-pressed-name](https://github.com/tejaswini101git/dsa-archive/tree/main/0925-long-pressed-name/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/tejaswini101git/dsa-archive/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1089-duplicate-zeros](https://github.com/tejaswini101git/dsa-archive/tree/main/1089-duplicate-zeros/) | Easy |
 ## String
@@ -118,6 +119,7 @@ Every solution aims to document:
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/tejaswini101git/dsa-archive/tree/main/0125-valid-palindrome/) | Easy |
 | [0392-is-subsequence](https://github.com/tejaswini101git/dsa-archive/tree/main/0392-is-subsequence/) | Easy |
+| [0925-long-pressed-name](https://github.com/tejaswini101git/dsa-archive/tree/main/0925-long-pressed-name/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
